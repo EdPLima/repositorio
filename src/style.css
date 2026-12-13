@@ -206,3 +206,6 @@ body{background:#f7f3ec;color:#292421;font-size:16px}
 
 /* Independent project expansion */
 .project-grid,.projects-grid{align-items:start}.project-grid>.project-card,.projects-grid>.project-card,.project-card{align-self:start;height:auto;min-height:0}.project-card .project-content{flex:0 0 auto}.project-card .project-links{margin-top:18px}
+
+/* Readable impact metrics */
+.impact-grid strong{font-size:clamp(36px,4vw,58px);line-height:1.15}.impact-grid p,.impact-grid span{font-size:17px;line-height:1.55}.impact-grid>div{padding:22px 20px}.impact{padding-block:24px}@media(max-width:600px){.impact-grid p,.impact-grid span{font-size:15px}.impact-grid>div{padding:14px}}
