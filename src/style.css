@@ -226,3 +226,6 @@ body{background:#f7f3ec;color:#292421;font-size:16px}
 .career-detail .client-logo:first-child{background:#20ed45;border-color:#20ed45}
 .career-detail .client-logo img,.career-detail .client-logo:first-child img{width:100%;height:100%;object-fit:contain;transform:none;filter:none}
 @media(max-width:700px){.career-detail{grid-template-columns:1fr}.career-detail .company-icon{width:140px;height:96px}.career-detail .client-logo,.career-detail .client-logo:first-child{width:min(180px,100%)}}
+
+/* M. Dias Branco: enlarge the existing wordmark within its blue field */
+.career-mdias{grid-template-columns:170px minmax(0,1fr)}.career-mdias .company-icon{width:170px;height:100px;background:#082765;padding:0;border:0}.career-mdias .company-icon img{object-fit:cover;transform:scale(1.32);background:#082765}@media(max-width:700px){.career-mdias{grid-template-columns:1fr}}
