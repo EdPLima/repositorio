@@ -217,3 +217,12 @@ body{background:#f7f3ec;color:#292421;font-size:16px}
 .career-detail .client-logo:first-child{padding:0;background:#20ed45;border-color:#20ed45;overflow:hidden}
 .career-detail .client-logo:first-child img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center;transform:none;filter:none;background:transparent}
 @media(max-width:700px){.career-detail{grid-template-columns:1fr}.career-detail .company-icon{width:76px;height:76px}}
+
+/* Preserve brand aspect ratios; no cropped wordmarks */
+.career-detail{grid-template-columns:140px minmax(0,1fr)}
+.career-detail .company-icon{width:140px;height:96px;padding:4px;background:#fff;overflow:hidden}
+.career-detail .company-icon img{width:100%;height:100%;object-fit:contain;transform:none}
+.career-detail .client-logo,.career-detail .client-logo:first-child{width:180px;height:90px;padding:0;background:#fff;border:1px solid #d7e2ea;overflow:hidden}
+.career-detail .client-logo:first-child{background:#20ed45;border-color:#20ed45}
+.career-detail .client-logo img,.career-detail .client-logo:first-child img{width:100%;height:100%;object-fit:contain;transform:none;filter:none}
+@media(max-width:700px){.career-detail{grid-template-columns:1fr}.career-detail .company-icon{width:140px;height:96px}.career-detail .client-logo,.career-detail .client-logo:first-child{width:min(180px,100%)}}
